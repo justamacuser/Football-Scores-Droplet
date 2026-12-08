@@ -1,3 +1,0 @@
-module MyDroplet {
-    header "/Users/sultan/Documents/GitHub/Football-Scores-Droplet/.build/index-build/arm64-apple-macosx/debug/MyDroplet.build/include/MyDroplet-Swift.h"
-}
