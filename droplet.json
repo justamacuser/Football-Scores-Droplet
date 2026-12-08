@@ -1,0 +1,33 @@
+{
+  "id": "football-scores",
+  "name": "Football Scores",
+  "version": "1.0.0",
+  "summary": "Scores, lineups and stats across seven competitions",
+  "description": "Scroll complete daily fixtures, favorite teams, save match predictions and follow live scores at the notch. Open lineups, statistics and available post-match highlights across the Premier League, La Liga, Bundesliga, Serie A, Ligue 1, Saudi Pro League and UEFA Champions League.",
+  "category": "media",
+  "kit": {
+    "abi": 1,
+    "minAPI": "1.35.0"
+  },
+  "minAppVersion": "15.3.0",
+  "capabilities": ["network-client", "expanded-surface"],
+  "surfaces": [
+    "shelf-widget",
+    "live-activity",
+    "expanded-surface"
+  ],
+  "icon": "MyDroplet.icon",
+  "creator": {
+    "name": "Your name",
+    "kind": "community",
+    "url": "https://example.com",
+    "avatar": "Creator.png",
+    "gitlab": "your-gitlab-username"
+  },
+  "source": {
+    "repository": "https://gitlab.com/droppyformac1/droplets/-/tree/main/droplets/my-droplet",
+    "license": "MIT"
+  },
+  "screenshots": [],
+  "keywords": ["football", "soccer", "scores", "fixtures", "Saudi Pro League", "Ligue 1", "Champions League"]
+}

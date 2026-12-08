@@ -1,0 +1,30 @@
+{
+  "object" : {
+    "artifacts" : [
+
+    ],
+    "dependencies" : [
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "droppykit",
+          "kind" : "remoteSourceControl",
+          "location" : "https://gitlab.com/droppyformac1/droppykit.git",
+          "name" : "droppykit"
+        },
+        "state" : {
+          "checkoutState" : {
+            "revision" : "9627ba67293990625e1d3d425cdf11da081d0d67",
+            "version" : "1.35.0"
+          },
+          "name" : "sourceControlCheckout"
+        },
+        "subpath" : "droppykit"
+      }
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}

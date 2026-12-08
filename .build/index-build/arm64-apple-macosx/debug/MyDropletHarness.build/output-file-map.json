@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/Users/sultan/Documents/GitHub/Football-Scores-Droplet/.build/index-build/arm64-apple-macosx/debug/MyDropletHarness.build/primary.swiftdeps"
+  },
+  "/Users/sultan/Documents/GitHub/Football-Scores-Droplet/Sources/MyDropletHarness/MyDropletHarness.swift": {
+    "dependencies": "/Users/sultan/Documents/GitHub/Football-Scores-Droplet/.build/index-build/arm64-apple-macosx/debug/MyDropletHarness.build/MyDropletHarness.d",
+    "object": "/Users/sultan/Documents/GitHub/Football-Scores-Droplet/.build/index-build/arm64-apple-macosx/debug/MyDropletHarness.build/MyDropletHarness.swift.o",
+    "swiftmodule": "/Users/sultan/Documents/GitHub/Football-Scores-Droplet/.build/index-build/arm64-apple-macosx/debug/MyDropletHarness.build/MyDropletHarness~partial.swiftmodule",
+    "swift-dependencies": "/Users/sultan/Documents/GitHub/Football-Scores-Droplet/.build/index-build/arm64-apple-macosx/debug/MyDropletHarness.build/MyDropletHarness.swiftdeps",
+    "diagnostics": "/Users/sultan/Documents/GitHub/Football-Scores-Droplet/.build/index-build/arm64-apple-macosx/debug/MyDropletHarness.build/MyDropletHarness.dia"  }
+}
